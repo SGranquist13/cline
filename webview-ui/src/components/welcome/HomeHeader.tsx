@@ -1,6 +1,6 @@
 import { EmptyRequest } from "@shared/proto/cline/common"
 import { InfoIcon } from "lucide-react"
-import ClineLogoVariable from "@/assets/ClineLogoVariable"
+import VbuildLogoVariable from "@/assets/VbuildLogoVariable"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
 import { useExtensionState } from "@/context/ExtensionStateContext"
 import { UiServiceClient } from "@/services/grpc-client"
@@ -23,7 +23,7 @@ const HomeHeader = ({ shouldShowQuickWins = false }: HomeHeaderProps) => {
 	return (
 		<div className="flex flex-col items-center mb-5">
 			<div className="my-7">
-				<ClineLogoVariable className="size-20" environment={environment} />
+				<VbuildLogoVariable className="size-20" environment={environment} />
 			</div>
 			<div className="text-center flex items-center justify-center">
 				<h1 className="m-0 font-bold">What can I do for you?</h1>

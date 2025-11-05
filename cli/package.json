@@ -1,13 +1,13 @@
 {
-    "name": "cline",
+    "name": "vbuild",
     "version": "1.0.3",
     "description": "Autonomous coding agent CLI - capable of creating/editing files, running commands, using the browser, and more",
-    "main": "cline-core.js",
+    "main": "vbuild-core.js",
     "bin": {
-        "cline": "./bin/cline",
-        "cline-host": "./bin/cline-host"
+        "vbuild": "./bin/vbuild",
+        "vbuild-host": "./bin/vbuild-host"
     },
-    "man": "./man/cline.1",
+    "man": "./man/vbuild.1",
     "scripts": {
         "postinstall": "node postinstall.js"
     },
@@ -23,7 +23,7 @@
         "node": ">=20.0.0"
     },
     "keywords": [
-        "cline",
+        "vbuild",
         "claude",
         "dev",
         "mcp",
@@ -38,16 +38,16 @@
         "cli"
     ],
     "author": {
-        "name": "Cline Bot Inc."
+        "name": "vbuild"
     },
     "license": "Apache-2.0",
     "repository": {
         "type": "git",
-        "url": "https://github.com/cline/cline"
+        "url": "https://github.com/SGranquist13/cline"
     },
-    "homepage": "https://cline.bot",
+    "homepage": "https://vbuild.dev",
     "bugs": {
-        "url": "https://github.com/cline/cline/issues"
+        "url": "https://github.com/SGranquist13/cline/issues"
     },
     "dependencies": {
         "@grpc/grpc-js": "^1.13.3",
